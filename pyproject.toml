@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rapidocr"
+version = "3.5.0"
+description = "RapidOCR with GPU provider fix"
+readme = "README.md"
+requires-python = ">=3.8"
+
+dependencies = [
+    "onnxruntime-gpu",
+    "opencv-python",
+    "numpy",
+    "shapely",
+    "pyclipper",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
